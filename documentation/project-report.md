@@ -23,13 +23,17 @@ Search, status and priority filters, and sorting options help users organize the
 
 ## 4. Screenshots
 
-Insert genuine screenshots of the completed application:
+### Dashboard
+![Dashboard](../assets/screenshots/01-dashboard.png)
 
-- **Dashboard:** [Insert dashboard screenshot]
-- **Task management:** [Insert screenshot showing tasks and task actions]
-- **Search and filters:** [Insert screenshot showing search and filter controls]
-- **Responsive view:** [Insert mobile or tablet screenshot]
+### Task Management
+![Task Management](../assets/screenshots/02-task-management.png)
 
+### Search and Filtering
+![Search and Filters](../assets/screenshots/03-search-filter.png)
+
+### Mobile Responsive Design
+![Mobile Responsive](../assets/screenshots/04-mobile-responsive.png)
 ## 5. Challenges and Solutions
 
 One challenge was organizing project files so that the HTML page could load its CSS and JavaScript correctly. I addressed this by arranging files into separate folders and checking relative paths. Another challenge was keeping dashboard statistics synchronized when tasks changed. JavaScript functions and DOM rendering update the task list and summary values. Local Storage was used to preserve tasks between browser visits. I also practised checking repository structure and commit history before publishing the project.
