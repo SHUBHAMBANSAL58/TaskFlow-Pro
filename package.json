@@ -1,0 +1,15 @@
+{
+  "name": "taskflow-pro",
+  "version": "1.0.0",
+  "description": "TaskFlow Pro - A smart productivity and task management application.",
+  "main": "server.js",
+  "scripts": {
+    "dev": "node server.js",
+    "start": "node server.js",
+    "build": "node --check server.js && node --check js/script.js",
+    "lint": "node --check server.js && node --check js/script.js"
+  },
+  "dependencies": {
+    "express": "^5.3.0"
+  }
+}
