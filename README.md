@@ -2,10 +2,6 @@
 
 A responsive task management web application built with HTML, CSS, and JavaScript. TaskFlow Pro helps users organize daily activities, manage deadlines, track productivity, and stay focused through a clean and interactive dashboard.
 
-## Live Demo
-
-[Open TaskFlow Pro](https://shubhambansal58.github.io/TaskFlow-Pro/)
-
 ## GitHub Repository
 
 [View Source Code](https://github.com/SHUBHAMBANSAL58/TaskFlow-Pro)
@@ -116,4 +112,3 @@ B.Tech Computer Science and Engineering
 
 ---
 
-*Built as a final project for the InternNova Web Development Internship.*
