@@ -6,6 +6,12 @@ A responsive task management web application built with HTML, CSS, and JavaScrip
 
 [View Source Code](https://github.com/SHUBHAMBANSAL58/TaskFlow-Pro)
 
+## Browser Preview
+
+[Open the static browser preview](https://raw.githack.com/SHUBHAMBANSAL58/TaskFlow-Pro/main/index.html)
+
+This is a convenience preview served from the repository's static HTML entry point, not an independently managed production deployment.
+
 ## Overview
 
 TaskFlow Pro is a browser-based productivity application designed to simplify everyday task management. Users can create tasks, update their details, monitor completion status, and organize work according to priority and deadlines.
